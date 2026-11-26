@@ -486,6 +486,24 @@
             customError.classList.remove('show');
           });
         }
+
+        /* ---------- Donate Now buttons: notify the outer page + scroll here ---------- */
+        var donateSection = document.getElementById('donate');
+        function scrollToDonate(e) {
+          if (e) { e.preventDefault(); }
+          if (!donateSection) { return; }
+          var y = donateSection.getBoundingClientRect().top +
+            (window.pageYOffset || document.documentElement.scrollTop || 0);
+          try {
+            window.parent.postMessage({ type: 'mf-scroll-donate', y: Math.round(y) }, '*');
+          } catch (err) { /* no parent frame — the scroll below still applies */ }
+          donateSection.scrollIntoView({
+            behavior: reduceMotion ? 'auto' : 'smooth',
+            block: 'start'
+          });
+        }
+        Array.prototype.slice.call(document.querySelectorAll('.band-donate, .sticky-donate'))
+          .forEach(function (btn) { btn.addEventListener('click', scrollToDonate); });
       })();
     </script>
   </body>
