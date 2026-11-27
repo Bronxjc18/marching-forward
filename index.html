@@ -263,6 +263,43 @@
       .org-block a:hover { text-decoration: underline; }
       .org-block .sep { margin: 0 8px; color: var(--line); }
 
+      /* ---------- Donors ---------- */
+      .donors { background: var(--bg); padding: 52px 16px 8px; }
+      .donors-inner { max-width: 720px; margin: 0 auto; }
+      .donors h2 {
+        font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--navy);
+        font-size: clamp(1.7rem, 5vw, 2.4rem); margin: 0 0 6px; text-align: center;
+      }
+      .donors-sub { text-align: center; color: var(--ink-soft); margin: 0 0 30px; }
+      .donor-list { list-style: none; margin: 0; padding: 0; }
+      .donor-row {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+        padding: 16px 4px; border-bottom: 1px solid var(--line);
+      }
+      .donor-row:first-child { border-top: 1px solid var(--line); }
+      .donor-who { min-width: 0; }
+      .donor-name {
+        font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--navy);
+        font-size: 1.15rem; overflow-wrap: break-word;
+      }
+      .donor-when { color: var(--ink-soft); font-size: 0.95rem; margin-top: 2px; }
+      .donor-amount {
+        font-family: "Montserrat", sans-serif; font-weight: 900; color: #d99a06;
+        font-size: 1.5rem; white-space: nowrap;
+      }
+      .donors-empty {
+        text-align: center; border: 1px dashed var(--line); border-radius: var(--radius);
+        padding: 34px 20px;
+      }
+      .donors-empty p { margin: 0 0 18px; font-size: 1.1rem; color: var(--ink); }
+      .donors-empty a {
+        display: inline-block; background: var(--gold); color: var(--navy-deep); text-decoration: none;
+        font-family: "Montserrat", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+        padding: 13px 38px; border-radius: 999px; font-size: 1rem;
+        transition: background 0.12s ease;
+      }
+      .donors-empty a:hover { background: var(--gold-hover); }
+
       /* ---------- Fixed bottom bar ---------- */
       .sticky-bar {
         position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
@@ -407,6 +444,18 @@
         </div>
       </section>
 
+      <section class="donors" aria-label="Donors">
+        <div class="donors-inner">
+          <h2>Donors</h2>
+          <p class="donors-sub">Thank you to everyone who has given to Marching Forward.</p>
+          <div class="donors-empty" id="donors-empty">
+            <p>Be the first to give.</p>
+            <a href="#donate">Donate Now</a>
+          </div>
+          <ul class="donor-list" id="donor-list"></ul>
+        </div>
+      </section>
+
       <section class="org-block" aria-label="Organisation details">
         <p class="org-title">Bronx Jewish Center</p>
         <p>
@@ -502,8 +551,72 @@
             block: 'start'
           });
         }
-        Array.prototype.slice.call(document.querySelectorAll('.band-donate, .sticky-donate'))
+        Array.prototype.slice.call(document.querySelectorAll('.band-donate, .sticky-donate, .donors-empty a'))
           .forEach(function (btn) { btn.addEventListener('click', scrollToDonate); });
+
+        /* ---------- Donors ----------
+           Add a donor by adding an entry here, newest first:
+           { name: 'Donor Name', amount: 72, date: '2026-12-05' }
+           Set anonymous: true to show the donor as "Anonymous". */
+        var DONORS = [];
+
+        function timeAgo(dateStr) {
+          var then = new Date(dateStr);
+          if (isNaN(then.getTime())) { return ''; }
+          var seconds = Math.floor((new Date() - then) / 1000);
+          if (seconds < 60) { return 'Just now'; }
+          var minutes = Math.floor(seconds / 60);
+          if (minutes < 60) { return minutes + (minutes === 1 ? ' minute ago' : ' minutes ago'); }
+          var hours = Math.floor(minutes / 60);
+          if (hours < 24) { return hours + (hours === 1 ? ' hour ago' : ' hours ago'); }
+          var days = Math.floor(hours / 24);
+          if (days < 7) { return days + (days === 1 ? ' day ago' : ' days ago'); }
+          var weeks = Math.floor(days / 7);
+          if (weeks < 5) { return weeks + (weeks === 1 ? ' week ago' : ' weeks ago'); }
+          var months = Math.floor(days / 30);
+          if (months < 12) { return months + (months === 1 ? ' month ago' : ' months ago'); }
+          var years = Math.floor(days / 365);
+          return years + (years === 1 ? ' year ago' : ' years ago');
+        }
+
+        function formatAmount(amount) {
+          var n = Number(amount);
+          if (isNaN(n)) { return ''; }
+          return '$' + n.toLocaleString('en-US');
+        }
+
+        var donorList = document.getElementById('donor-list');
+        var donorsEmpty = document.getElementById('donors-empty');
+        if (donorList) {
+          if (DONORS.length === 0) {
+            donorList.style.display = 'none';
+          } else {
+            if (donorsEmpty) { donorsEmpty.style.display = 'none'; }
+            DONORS.forEach(function (donor) {
+              var row = document.createElement('li');
+              row.className = 'donor-row';
+
+              var who = document.createElement('div');
+              who.className = 'donor-who';
+              var nameEl = document.createElement('div');
+              nameEl.className = 'donor-name';
+              nameEl.textContent = donor.anonymous ? 'Anonymous' : (donor.name || 'Anonymous');
+              var whenEl = document.createElement('div');
+              whenEl.className = 'donor-when';
+              whenEl.textContent = timeAgo(donor.date);
+              who.appendChild(nameEl);
+              who.appendChild(whenEl);
+
+              var amountEl = document.createElement('div');
+              amountEl.className = 'donor-amount';
+              amountEl.textContent = formatAmount(donor.amount);
+
+              row.appendChild(who);
+              row.appendChild(amountEl);
+              donorList.appendChild(row);
+            });
+          }
+        }
       })();
     </script>
   </body>
