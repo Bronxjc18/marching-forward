@@ -283,6 +283,7 @@
         font-size: 1.15rem; overflow-wrap: break-word;
       }
       .donor-when { color: var(--ink-soft); font-size: 0.95rem; margin-top: 2px; }
+      .donor-message { color: var(--ink-soft); font-size: 0.95rem; margin-top: 2px; overflow-wrap: break-word; }
       .donor-amount {
         font-family: "Montserrat", sans-serif; font-weight: 900; color: #d99a06;
         font-size: 1.5rem; white-space: nowrap;
@@ -352,14 +353,14 @@
     <section class="goal-band" aria-label="Campaign progress">
       <div class="inner">
         <div class="band-raised">
-          <span class="band-amount">$0</span>
+          <span class="band-amount" id="band-amount">$0</span>
           <span class="band-raised-label">Raised</span>
         </div>
         <div class="band-progress">
-          <div class="band-track" role="img" aria-label="0 percent of the $20,000 goal raised"><i></i></div>
+          <div class="band-track" id="band-track" role="img" aria-label="0 percent of the $20,000 goal raised"><i id="band-fill"></i></div>
         </div>
         <div class="band-pct">
-          <span class="pct-num">0%</span>
+          <span class="pct-num" id="band-pct-num">0%</span>
           <span class="pct-label">of $20,000<br />goal</span>
         </div>
         <a class="band-donate" href="#donate">Donate Now</a>
@@ -554,11 +555,19 @@
         Array.prototype.slice.call(document.querySelectorAll('.band-donate, .sticky-donate, .donors-empty a'))
           .forEach(function (btn) { btn.addEventListener('click', scrollToDonate); });
 
-        /* ---------- Donors ----------
-           Add a donor by adding an entry here, newest first:
-           { name: 'Donor Name', amount: 72, date: '2026-12-05' }
-           Set anonymous: true to show the donor as "Anonymous". */
-        var DONORS = [];
+        /* ---------- Donors + raised total ----------
+           Primary source: donors.json in the same folder as this page
+           (on GitHub Pages), shaped as:
+             { "raised": 0, "donors": [
+                 { "name": "Display Name", "amount": 36,
+                   "at": "2026-11-27T03:00:00Z", "anonymous": false,
+                   "message": "optional dedication" } ] }
+           If that fetch fails for any reason, the page falls back to the
+           inline list below and the goal band's starting values, so the
+           Donors section never renders blank. */
+        var FALLBACK_DONORS = [];
+        var FALLBACK_RAISED = 0;
+        var GOAL = 20000;
 
         function timeAgo(dateStr) {
           var then = new Date(dateStr);
@@ -585,37 +594,120 @@
           return '$' + n.toLocaleString('en-US');
         }
 
-        var donorList = document.getElementById('donor-list');
-        var donorsEmpty = document.getElementById('donors-empty');
-        if (donorList) {
-          if (DONORS.length === 0) {
-            donorList.style.display = 'none';
-          } else {
-            if (donorsEmpty) { donorsEmpty.style.display = 'none'; }
-            DONORS.forEach(function (donor) {
-              var row = document.createElement('li');
-              row.className = 'donor-row';
+        function formatMoney(amount) {
+          var n = Number(amount);
+          if (isNaN(n)) { n = 0; }
+          if (Math.round(n) === n) { return '$' + n.toLocaleString('en-US'); }
+          return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
 
-              var who = document.createElement('div');
-              who.className = 'donor-who';
-              var nameEl = document.createElement('div');
-              nameEl.className = 'donor-name';
-              nameEl.textContent = donor.anonymous ? 'Anonymous' : (donor.name || 'Anonymous');
+        function donorTime(donor) {
+          return donor.at || donor.date || '';
+        }
+
+        function updateGoalBand(raised) {
+          var n = Number(raised);
+          if (isNaN(n) || n < 0) { n = 0; }
+          var pct = GOAL > 0 ? (n / GOAL) * 100 : 0;
+          var pctDisplay = Math.round(pct);
+          var pctCapped = Math.min(100, Math.max(0, pct));
+          var amountEl = document.getElementById('band-amount');
+          if (amountEl) { amountEl.textContent = formatMoney(n); }
+          var fillEl = document.getElementById('band-fill');
+          if (fillEl) { fillEl.style.width = pctCapped + '%'; }
+          var pctEl = document.getElementById('band-pct-num');
+          if (pctEl) { pctEl.textContent = pctDisplay + '%'; }
+          var trackEl = document.getElementById('band-track');
+          if (trackEl) {
+            trackEl.setAttribute('aria-label', pctDisplay + ' percent of the $20,000 goal raised');
+          }
+        }
+
+        function renderDonors(list) {
+          var donorList = document.getElementById('donor-list');
+          var donorsEmpty = document.getElementById('donors-empty');
+          if (!donorList) { return; }
+          var donors = Array.prototype.slice.call(list || []);
+          donors.sort(function (a, b) {
+            var ta = new Date(donorTime(a)).getTime();
+            var tb = new Date(donorTime(b)).getTime();
+            if (isNaN(ta)) { ta = 0; }
+            if (isNaN(tb)) { tb = 0; }
+            return tb - ta;
+          });
+          donorList.innerHTML = '';
+          if (donors.length === 0) {
+            donorList.style.display = 'none';
+            if (donorsEmpty) { donorsEmpty.style.display = ''; }
+            return;
+          }
+          if (donorsEmpty) { donorsEmpty.style.display = 'none'; }
+          donorList.style.display = '';
+          donors.forEach(function (donor) {
+            var row = document.createElement('li');
+            row.className = 'donor-row';
+
+            var who = document.createElement('div');
+            who.className = 'donor-who';
+            var nameEl = document.createElement('div');
+            nameEl.className = 'donor-name';
+            nameEl.textContent = donor.anonymous ? 'Anonymous' : (donor.name || 'Anonymous');
+            who.appendChild(nameEl);
+            if (donor.message && String(donor.message).trim() !== '') {
+              var msgEl = document.createElement('div');
+              msgEl.className = 'donor-message';
+              msgEl.textContent = String(donor.message);
+              who.appendChild(msgEl);
+            }
+            var whenText = timeAgo(donorTime(donor));
+            if (whenText) {
               var whenEl = document.createElement('div');
               whenEl.className = 'donor-when';
-              whenEl.textContent = timeAgo(donor.date);
-              who.appendChild(nameEl);
+              whenEl.textContent = whenText;
               who.appendChild(whenEl);
+            }
 
-              var amountEl = document.createElement('div');
-              amountEl.className = 'donor-amount';
-              amountEl.textContent = formatAmount(donor.amount);
+            var amountEl = document.createElement('div');
+            amountEl.className = 'donor-amount';
+            amountEl.textContent = formatAmount(donor.amount);
 
-              row.appendChild(who);
-              row.appendChild(amountEl);
-              donorList.appendChild(row);
+            row.appendChild(who);
+            row.appendChild(amountEl);
+            donorList.appendChild(row);
+          });
+        }
+
+        /* Fallback first, so the section is never blank while loading. */
+        renderDonors(FALLBACK_DONORS);
+        updateGoalBand(FALLBACK_RAISED);
+
+        /* Then load donors.json from the same folder as the page. */
+        if (window.fetch) {
+          fetch('donors.json', { cache: 'no-store' })
+            .then(function (res) {
+              if (!res.ok) { throw new Error('donors.json: ' + res.status); }
+              return res.json();
+            })
+            .then(function (data) {
+              if (!data || typeof data !== 'object') { throw new Error('donors.json: unexpected shape'); }
+              var donors = Array.isArray(data.donors) ? data.donors : [];
+              var raised;
+              if (typeof data.raised === 'number' && !isNaN(data.raised)) {
+                raised = data.raised;
+              } else {
+                raised = donors.reduce(function (sum, d) {
+                  var a = Number(d && d.amount);
+                  return sum + (isNaN(a) ? 0 : a);
+                }, 0);
+              }
+              renderDonors(donors);
+              updateGoalBand(raised);
+            })
+            .catch(function () {
+              /* Keep the fallback already rendered above. */
+              renderDonors(FALLBACK_DONORS);
+              updateGoalBand(FALLBACK_RAISED);
             });
-          }
         }
       })();
     </script>
