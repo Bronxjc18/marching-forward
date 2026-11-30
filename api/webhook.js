@@ -24,8 +24,13 @@
 // Bronx Jewish Center; only the header is the letterhead.
 //
 // Checkout custom fields (all optional, on every payment link): Name,
-// Donate anonymously (dropdown), Message or dedication, Address. The
-// address goes ONLY to the office notice email — never into donors.json,
+// Donate anonymously (dropdown), Message or dedication. Stripe allows
+// only 3 custom fields, and its built-in billing address collection
+// turned out to be required, not optional (tested 2026-11-29), so no
+// address is collected on the links right now. The code still reads an
+// address if one ever arrives — first a custom 'Address' field, then
+// the built-in billing address — so it works either way. Any address
+// goes ONLY to the office notice email — never into donors.json,
 // because the page's donor list is public.
 
 const crypto = require('node:crypto');
@@ -136,12 +141,22 @@ function donorFromSession(session) {
     at: new Date((session.created || Date.now() / 1000) * 1000).toISOString(),
     anonymous,
     message: (fields['Message or dedication'] || '').trim(),
-    // Donor's mailing address (optional checkout field). Kept OUT of
-    // donors.json — the page's donor list is public. It goes only to the
-    // office notice email; addDonor strips it before writing.
-    address: (fields['Address'] || '').trim(),
+    // Donor's mailing address. Prefer the old custom field if present,
+    // otherwise Stripe's built-in billing address (customer_details.
+    // address: line1, line2, city, state, postal_code, country). Kept OUT
+    // of donors.json — the page's donor list is public. It goes only to
+    // the office notice email; addDonor strips it before writing.
+    address: (fields['Address'] || formatAddress(session.customer_details && session.customer_details.address) || '').trim(),
     session: session.id,
   };
+}
+
+// One-line mailing address from Stripe's structured billing address.
+function formatAddress(a) {
+  if (!a) return '';
+  return [a.line1, a.line2, a.city, a.state, a.postal_code, a.country]
+    .filter((p) => p && String(p).trim())
+    .join(', ');
 }
 
 // ---- Read donors.json, add the donor (dedupe by session id), write back ----
@@ -243,7 +258,7 @@ function thankYouText(name, amountStr, when) {
     '900 Pelham Parkway South, Bronx, New York 10462\n' +
     '(718) 812-1701 • office@bronxjewishcenter.org • www.bronxjewishcenter.org\n\n' +
     'Dear ' + name + ',\n\n' +
-    'Thank you for your generous gift of ' + amountStr + ' to Bronx Jewish Center\u2019s Marching Forward campaign, received on ' + when + '.\n\n' +
+    'Thank you for your generous gift of ' + amountStr + ' to Bronx Jewish Center’s Marching Forward campaign, received on ' + when + '.\n\n' +
     'Bronx Jewish Center, Tax ID ' + TAX_ID + '. No goods or services were provided in exchange for your gift.\n\n' +
     'With gratitude,\nBronx Jewish Center'
   );
