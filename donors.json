@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Danil Borukhov",
+      "amount": 200,
+      "at": "2026-12-11T19:07:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-cash-2026-12-11-danil-borukhov"
+    },
+    {
       "name": "Anonymous",
       "amount": 3,
       "at": "2026-11-27T02:57:19.000Z",
@@ -25,5 +33,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 6
+  "raised": 206
 }
