@@ -1,10 +1,10 @@
 {
   "donors": [
     {
-      "name": "BENJAMIN YUNUS",
+      "name": "Anonymous",
       "amount": 720,
       "at": "2026-12-14T18:46:06.000Z",
-      "anonymous": false,
+      "anonymous":true,
       "message": "",
       "session": "cs_live_a06WXO1BY2KVwVXYKUyEGVvgHSQOThXyRxztL1TFYUpfoS4nkw3XRyLAGU"
     },
