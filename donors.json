@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "BENJAMIN YUNUS",
+      "amount": 720,
+      "at": "2026-12-14T18:46:06.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a06WXO1BY2KVwVXYKUyEGVvgHSQOThXyRxztL1TFYUpfoS4nkw3XRyLAGU"
+    },
+    {
       "name": "Danil Borukhov",
       "amount": 200,
       "at": "2026-12-11T19:07:00.000Z",
@@ -33,5 +41,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 206
+  "raised": 926
 }
