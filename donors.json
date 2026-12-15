@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Miriam and Tzvi Norowitz",
+      "amount": 500,
+      "at": "2026-12-15T22:50:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0EkDAZr4sgzWTxS21USiiUML7L2fGsaePy1IAbhwx2Q5Er4FR1LR8LZlo"
+    },
+    {
       "name": "Manuel Gomez",
       "amount": 1800,
       "at": "2026-12-15T19:39:00.000Z",
@@ -12,7 +20,7 @@
       "name": "Anonymous",
       "amount": 720,
       "at": "2026-12-14T18:46:06.000Z",
-      "anonymous":true,
+      "anonymous": true,
       "message": "",
       "session": "cs_live_a06WXO1BY2KVwVXYKUyEGVvgHSQOThXyRxztL1TFYUpfoS4nkw3XRyLAGU"
     },
@@ -49,5 +57,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 2726
+  "raised": 3226
 }
