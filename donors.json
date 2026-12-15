@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Manuel Gomez",
+      "amount": 1800,
+      "at": "2026-12-15T19:39:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-check-2026-12-10-manuel-gomez"
+    },
+    {
       "name": "Anonymous",
       "amount": 720,
       "at": "2026-12-14T18:46:06.000Z",
@@ -41,5 +49,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 926
+  "raised": 2726
 }
