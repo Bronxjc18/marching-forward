@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Dr. Roger Chehova",
+      "amount": 201,
+      "at": "2026-12-17T21:09:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-check-2026-12-12-roger-chehova"
+    },
+    {
       "name": "Faigie Strom",
       "amount": 180,
       "at": "2026-12-17T20:06:51.000Z",
@@ -65,5 +73,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 3406
+  "raised": 3607
 }
