@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Faigie Strom",
+      "amount": 180,
+      "at": "2026-12-17T20:06:51.000Z",
+      "anonymous": false,
+      "message": "In honor of all the Pewzners hard work!!",
+      "session": "cs_live_a0WclNlmehm1DZiXB5smOhvph9vEi71GFK1SCaojBlFgfaVRtCiAUXEf83"
+    },
+    {
       "name": "Miriam and Tzvi Norowitz",
       "amount": 500,
       "at": "2026-12-15T22:50:00.000Z",
@@ -57,5 +65,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 3226
+  "raised": 3406
 }
