@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Anonymous",
+      "amount": 260,
+      "at": "2026-12-17T23:33:49.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0oWHTZvTwhd1V5G6mBvA1RZjI4BgZLIMEr4nmIlO3AzrX77hgtzi7CKif"
+    },
+    {
       "name": "Dr. Roger Chehova",
       "amount": 201,
       "at": "2026-12-17T21:09:00.000Z",
@@ -73,5 +81,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 3607
+  "raised": 3867
 }
