@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "aharon Kupfer",
+      "amount": 180,
+      "at": "2026-12-18T20:32:01.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a01CvIvuApCHwMiTeo6CFN3T35aP8DUkXOZreoUv1OnrxUtVuC6K1YHdZS"
+    },
+    {
       "name": "Anonymous",
       "amount": 260,
       "at": "2026-12-17T23:33:49.000Z",
@@ -81,5 +89,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 3867
+  "raised": 4047
 }
