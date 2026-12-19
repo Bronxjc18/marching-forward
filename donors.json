@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "LILY LEADER",
+      "amount": 36,
+      "at": "2026-12-19T03:52:42.000Z",
+      "anonymous": false,
+      "message": "Thank you for the Hanukka party",
+      "session": "cs_live_a0NpYeU5FvQ1ghlr3clk6n46IaOBS7IumnEzl7hCMsN4WHOzekZWMNKNf1"
+    },
+    {
       "name": "aharon Kupfer",
       "amount": 180,
       "at": "2026-12-18T20:32:01.000Z",
@@ -89,5 +97,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 4047
+  "raised": 4083
 }
