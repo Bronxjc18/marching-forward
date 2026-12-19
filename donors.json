@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Elizabeth Zacuto",
+      "amount": 36,
+      "at": "2026-12-19T04:22:31.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0LC5NWWFvJn9fyyDLitu6pA4wz8izfh6Ohr3mJbCm5byxNgBuBSNBUClk"
+    },
+    {
       "name": "LILY LEADER",
       "amount": 36,
       "at": "2026-12-19T03:52:42.000Z",
@@ -97,5 +105,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 4083
+  "raised": 4119
 }
