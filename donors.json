@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Nechoma Greisman",
+      "amount": 36,
+      "at": "2026-12-20T23:40:49.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0jNQGcEcSjvrZzHAVgXgTJabwJ9mt7d1YBV07eBCsfSLvRZJEufyly2Fk"
+    },
+    {
       "name": "Ruth Moreira",
       "amount": 50,
       "at": "2026-12-12T17:00:00.000Z",
@@ -113,5 +121,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 4169
+  "raised": 4205
 }
