@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Bruma Realty LLC",
+      "amount": 1001,
+      "at": "2026-12-20T23:58:34.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0en153mMPGrwoePy0FqH9lmarbwv2too6btsZOr3RTQPU3znsnKRwYiXH"
+    },
+    {
       "name": "Nechoma Greisman",
       "amount": 36,
       "at": "2026-12-20T23:40:49.000Z",
@@ -121,5 +129,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 4205
+  "raised": 5206
 }
