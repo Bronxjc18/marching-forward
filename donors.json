@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "E.M. Brown, Inc.",
+      "amount": 600,
+      "at": "2026-12-21T21:10:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-check-2026-12-21-em-brown-10740"
+    },
+    {
       "name": "Chaya Berkowitz",
       "amount": 100,
       "at": "2026-12-21T02:10:44.000Z",
@@ -137,5 +145,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 5306
+  "raised": 5906
 }
