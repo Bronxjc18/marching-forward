@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Chaya Berkowitz",
+      "amount": 100,
+      "at": "2026-12-21T02:10:44.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0r0ml9KhryvcqGtSYCA3vYUoYu97ALQInOy1Ng5vDCO7BsANOAmHdKSog"
+    },
+    {
       "name": "Bruma Realty LLC",
       "amount": 1001,
       "at": "2026-12-20T23:58:34.000Z",
@@ -129,5 +137,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 5206
+  "raised": 5306
 }
