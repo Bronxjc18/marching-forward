@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Yitzchon and Esty Tsap",
+      "amount": 200,
+      "at": "2026-12-22T12:42:43.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0wWWhYXpWX9H8iE1I4LoZOEHxIUZYzD8yGsJRI5fBIoSwcPlslR3vHTMy"
+    },
+    {
       "name": "E.M. Brown, Inc.",
       "amount": 600,
       "at": "2026-12-21T21:10:00.000Z",
@@ -145,5 +153,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 5906
+  "raised": 6106
 }
