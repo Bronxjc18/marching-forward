@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "MICHAEL BANGIYEV",
+      "amount": 505,
+      "at": "2026-12-23T03:46:59.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a087QauxOx5SUDX7u7emi7sH6i4DsXFecioegg0Pd81NKFVOoZEIjnY6U8"
+    },
+    {
       "name": "Samuel Singer",
       "amount": 36,
       "at": "2026-12-22T14:04:33.000Z",
@@ -161,5 +169,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 6142
+  "raised": 6647
 }
