@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Prosper",
+      "amount": 326,
+      "at": "2026-12-23T12:09:49.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0F9p43b6mRUUbbUtsPvuhd7bjf998349GCBpcq0Ttj8Re0P9CxDmbXyWy"
+    },
+    {
       "name": "MICHAEL BANGIYEV",
       "amount": 505,
       "at": "2026-12-23T03:46:59.000Z",
@@ -169,5 +177,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 6647
+  "raised": 6973
 }
