@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Sholom ber and Muka Pewzner",
+      "amount": 540,
+      "at": "2026-12-23T14:26:26.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0SsUrzHg9Ib1wX0oTOVEs4gckZEt5BGUCHSpBy1EMpVs8MCYpZ9kEtYD2"
+    },
+    {
       "name": "Prosper",
       "amount": 326,
       "at": "2026-12-23T12:09:49.000Z",
@@ -177,5 +185,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 6973
+  "raised": 7513
 }
