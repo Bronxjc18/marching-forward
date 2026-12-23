@@ -1,6 +1,30 @@
 {
   "donors": [
     {
+      "name": "Doris Chinsky",
+      "amount": 300,
+      "at": "2026-12-23T17:04:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-check-2026-12-23-doris-chinsky"
+    },
+    {
+      "name": "Ruth Moreira",
+      "amount": 200,
+      "at": "2026-12-23T17:03:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-check-2026-12-23-ruth-moreira"
+    },
+    {
+      "name": "Wilfredo Garcia",
+      "amount": 50,
+      "at": "2026-12-23T17:02:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-cash-2026-12-23-wilfredo-garcia"
+    },
+    {
       "name": "Wilfredo Garcia",
       "amount": 201,
       "at": "2026-12-23T16:24:50.000Z",
@@ -193,5 +217,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 7714
+  "raised": 8264
 }
