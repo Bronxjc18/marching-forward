@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Wilfredo Garcia",
+      "amount": 201,
+      "at": "2026-12-23T16:24:50.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0gQeD50arfbCIOeaYYMAsixIR2AJkxwzgJFETXdWMfoNO1IexmW7pcHkU"
+    },
+    {
       "name": "Sholom ber and Muka Pewzner",
       "amount": 540,
       "at": "2026-12-23T14:26:26.000Z",
@@ -185,5 +193,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 7513
+  "raised": 7714
 }
