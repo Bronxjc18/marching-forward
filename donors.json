@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Mendel and Dobi Greisman",
+      "amount": 180,
+      "at": "2026-12-24T17:41:25.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a09ExOpuOa1tDs2M5X5pePEHy5ePe0yTsQ9xqYH9sOcpqmthCGryy3bV7B"
+    },
+    {
       "name": "Moshe Raichik",
       "amount": 36,
       "at": "2026-12-24T16:39:59.000Z",
@@ -225,5 +233,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 8300
+  "raised": 8480
 }
