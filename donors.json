@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Chaya Mushka Brikman",
+      "amount": 18,
+      "at": "2026-12-24T18:55:17.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0f0ZILMSR6F3Ws6u3e7oR2n1xFAVzJmruPmnIFl8mgerIrAlddy4x3PyT"
+    },
+    {
       "name": "Major Palatnik",
       "amount": 100,
       "at": "2026-12-24T18:16:00.000Z",
@@ -249,5 +257,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 8616
+  "raised": 8634
 }
