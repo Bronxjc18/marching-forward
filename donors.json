@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Chana Liberow",
+      "amount": 54,
+      "at": "2026-12-24T20:35:25.000Z",
+      "anonymous": false,
+      "message": "Much continued Hatzlacha!",
+      "session": "cs_live_a0Iu3KZz0jorFJm1Va3jOefayJPZI4xXM6PjqdCoOrOYb9rCh6istXMOtF"
+    },
+    {
       "name": "Chaya Mushka Brikman",
       "amount": 18,
       "at": "2026-12-24T18:55:17.000Z",
@@ -257,5 +265,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 8634
+  "raised": 8688
 }
