@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Moshe Raichik",
+      "amount": 36,
+      "at": "2026-12-24T16:39:59.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0DgxVGBaXcsN5b4szNPJQS3GEeh8zZn99SlyZHNbSYp22AYUNt0cJbfT9"
+    },
+    {
       "name": "Doris Chinsky",
       "amount": 300,
       "at": "2026-12-23T17:04:00.000Z",
@@ -217,5 +225,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 8264
+  "raised": 8300
 }
