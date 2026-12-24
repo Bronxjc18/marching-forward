@@ -1,6 +1,22 @@
 {
   "donors": [
     {
+      "name": "Major Palatnik",
+      "amount": 100,
+      "at": "2026-12-24T18:16:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-check-2026-12-24-major-palatnik"
+    },
+    {
+      "name": "Florina Ionescu",
+      "amount": 36,
+      "at": "2026-12-24T18:15:00.000Z",
+      "anonymous": false,
+      "message": "Thank you so much for everything!",
+      "session": "manual-2026-12-24-florina-ionescu"
+    },
+    {
       "name": "Mendel and Dobi Greisman",
       "amount": 180,
       "at": "2026-12-24T17:41:25.000Z",
@@ -233,5 +249,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 8480
+  "raised": 8616
 }
