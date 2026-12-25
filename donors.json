@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Michael Hakimi",
+      "amount": 360,
+      "at": "2026-12-25T06:21:02.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0xy2TM1ekAvknFAKxfXDWNox6qfI0ckIJSJKKudw76BC0nNcyKD4FmQi9"
+    },
+    {
       "name": "Chana Liberow",
       "amount": 54,
       "at": "2026-12-24T20:35:25.000Z",
@@ -265,5 +273,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 8688
+  "raised": 9048
 }
