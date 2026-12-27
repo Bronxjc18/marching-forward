@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Joel Sklaroff",
+      "amount": 50,
+      "at": "2026-12-27T01:03:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-26-joel-sklaroff"
+    },
+    {
       "name": "Michael Hakimi",
       "amount": 360,
       "at": "2026-12-25T06:21:02.000Z",
@@ -273,5 +281,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 9048
+  "raised": 9098
 }
