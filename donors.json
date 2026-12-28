@@ -1,6 +1,21 @@
 {
   "donors": [
-    {"name":"Pelham Uniform","amount":50,"at":"2026-12-28T17:58:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-28-pelham-uniform"},
+    {
+      "name": "Glen & Leslie Marianko",
+      "amount": 180,
+      "at": "2026-12-28T22:56:05.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0pxTLf3xsE6g00YkhEnnMURbxf7jZwS2pNnc99jETZCw7GEV545Pi3I6O"
+    },
+    {
+      "name": "Pelham Uniform",
+      "amount": 50,
+      "at": "2026-12-28T17:58:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-28-pelham-uniform"
+    },
     {
       "name": "Yair & Yaelle Shahak",
       "amount": 180,
@@ -298,5 +313,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 9508
+  "raised": 9688
 }
