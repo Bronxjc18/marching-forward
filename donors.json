@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Yair & Yaelle Shahak",
+      "amount": 180,
+      "at": "2026-12-28T17:18:58.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0snHWHgVpYKlP89BTiKOOh5LUa0rSK9WLHXZA6UJL997ox4alxFcNIVAL"
+    },
+    {
       "name": "Tammi Cohn",
       "amount": 180,
       "at": "2026-12-27T22:05:32.000Z",
@@ -289,5 +297,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 9278
+  "raised": 9458
 }
