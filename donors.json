@@ -1,5 +1,6 @@
 {
   "donors": [
+    {"name":"Pelham Uniform","amount":50,"at":"2026-12-28T17:58:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-28-pelham-uniform"},
     {
       "name": "Yair & Yaelle Shahak",
       "amount": 180,
@@ -297,5 +298,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 9458
+  "raised": 9508
 }
