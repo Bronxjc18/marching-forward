@@ -1,6 +1,15 @@
 {
   "donors": [
     {
+      "name": "Igor Karadimov",
+      "amount": 180,
+      "at": "2026-12-28T23:17:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-28-igor-karadimov"
+    },
+    {
+    {
       "name": "Glen & Leslie Marianko",
       "amount": 180,
       "at": "2026-12-28T22:56:05.000Z",
@@ -313,5 +322,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 9688
+  "raised": 9868
 }
