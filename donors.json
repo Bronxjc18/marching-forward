@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Yuriy Khasidov",
+      "amount": 100,
+      "at": "2026-12-29T22:56:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-29-yuriy-khasidov"
+    },
+    {
       "name": "gisele Garelik",
       "amount": 36,
       "at": "2026-12-29T03:10:22.000Z",
@@ -337,5 +345,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 10007
+  "raised": 10107
 }
