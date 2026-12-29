@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Iosif Grimberg",
+      "amount": 180,
+      "at": "2026-12-29T23:57:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-29-iosif-grimberg"
+    },
+    {
       "name": "Yuriy Khasidov",
       "amount": 100,
       "at": "2026-12-29T22:56:00.000Z",
@@ -345,5 +353,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 10107
+    "raised": 10287
 }
