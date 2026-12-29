@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "gisele Garelik",
+      "amount": 36,
+      "at": "2026-12-29T03:10:22.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0rizhYmLcuk5eHxJcx8oCyw1B1dTyWrTJlsf3XoEUfALaF2kbO6fQEpHy"
+    },
+    {
       "name": "Judith Alpert",
       "amount": 103,
       "at": "2026-12-29T20:07:52.000Z",
@@ -329,5 +337,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 9971
+  "raised": 10007
 }
