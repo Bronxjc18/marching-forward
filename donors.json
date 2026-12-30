@@ -1,5 +1,6 @@
 { 
   "donors": [
+    {"name":"Chaim & Aliza Weitzman","amount":100,"at":"2026-12-30T20:40:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-30-weitzman"},
     {"name":"Bronx Truck Stop Repair Inc","amount":250,"at":"2026-12-30T20:33:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-30-bronx-truck-stop"},
     {
       "name": "Shimon Rosenbaum",
@@ -370,5 +371,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 10817
+  "raised": 10917
 }
