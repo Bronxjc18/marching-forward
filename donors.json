@@ -1,6 +1,21 @@
 {
   "donors": [
-{"name": "Nechama Liberow", "amount": 180, "at": "2026-12-29T23:09:31.000Z", "anonymous": false, "message": "", "session": "manual-2026-12-29-nechama-liberow"},
+    {
+      "name": "Shimon Rosenbaum",
+      "amount": 100,
+      "at": "2026-12-30T18:44:54.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a092HMoqnr5ZKH2T8pTBUuWnsEeZu5yqBqUq6UPCSiG0ZT7jBOnOlfmeED"
+    },
+    {
+      "name": "Nechama Liberow",
+      "amount": 180,
+      "at": "2026-12-29T23:09:31.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-29-nechama-liberow"
+    },
     {
       "name": "Iosif Grimberg",
       "amount": 180,
@@ -354,5 +369,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-    "raised": 10467
+  "raised": 10567
 }
