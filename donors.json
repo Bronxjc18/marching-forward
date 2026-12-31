@@ -1,20 +1,84 @@
 {
-  "donors": [{"name":"Joel\u0020Silver","amount":50,"at":"2026-12-31T20:18:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-joel-silver"},{"name":"Nissan\u0020Cohen","amount":180,"at":"2026-12-31T20:09:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-nissan-cohen"},{"name":"Richard\u0020Harrow","amount":125,"at":"2026-12-31T18:31:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-harrow"},{"name":"Albert\u0020Kahen","amount":150,"at":"2026-12-31T18:30:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-kahen"},     {       "name":"Imtiaz Ghumman",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-ghumman"     },     {       "name":"Yelena Makarov MD PC",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-makarov"     },     {       "name":"Wolf & Fuhrman, LLP",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-wolf-fuhrman"     },
+  "donors": [
     {
-      "name":"Eugeny\u0020Rubashevsky\u0020and\u0020Tatyana\u0020Tchaikovskaya",
-      "amount":180,
-      "at":"2026-12-31T00:55:00.000Z",
-      "anonymous":false,
-      "message":"",
-      "session":"manual-2026-12-30-tatyana"
+      "name": "Jaclyn Weinholtz",
+      "amount": 72,
+      "at": "2026-12-31T23:01:49.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a00ydCDI06WeqWkAHaussIYh8IqZO4Qo1xIwAeBBG9RHJxO73bOgsfqhp0"
     },
     {
-      "name":"Lance\u0020Zavin",
-      "amount":200,
-      "at":"2026-12-31T14:56:00.000Z",
-      "anonymous":false,
-      "message":"",
-      "session":"manual-2026-12-31-lance-zavin"
+      "name": "Joel Silver",
+      "amount": 50,
+      "at": "2026-12-31T20:18:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-joel-silver"
+    },
+    {
+      "name": "Nissan Cohen",
+      "amount": 180,
+      "at": "2026-12-31T20:09:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-nissan-cohen"
+    },
+    {
+      "name": "Richard Harrow",
+      "amount": 125,
+      "at": "2026-12-31T18:31:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-harrow"
+    },
+    {
+      "name": "Albert Kahen",
+      "amount": 150,
+      "at": "2026-12-31T18:30:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-kahen"
+    },
+    {
+      "name": "Imtiaz Ghumman",
+      "amount": 500,
+      "at": "2026-12-31T16:57:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-ghumman"
+    },
+    {
+      "name": "Yelena Makarov MD PC",
+      "amount": 500,
+      "at": "2026-12-31T16:57:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-makarov"
+    },
+    {
+      "name": "Wolf & Fuhrman, LLP",
+      "amount": 500,
+      "at": "2026-12-31T16:57:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-wolf-fuhrman"
+    },
+    {
+      "name": "Eugeny Rubashevsky and Tatyana Tchaikovskaya",
+      "amount": 180,
+      "at": "2026-12-31T00:55:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-30-tatyana"
+    },
+    {
+      "name": "Lance Zavin",
+      "amount": 200,
+      "at": "2026-12-31T14:56:00.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "manual-2026-12-31-lance-zavin"
     },
     {
       "name": "peretz and Mashie",
@@ -425,5 +489,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 13492
+  "raised": 13564
 }
