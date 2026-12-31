@@ -1,5 +1,5 @@
 {
-  "donors": [{"name":"Albert\u0020Kahen","amount":150,"at":"2026-12-31T18:30:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-kahen"},     {       "name":"Imtiaz Ghumman",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-ghumman"     },     {       "name":"Yelena Makarov MD PC",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-makarov"     },     {       "name":"Wolf & Fuhrman, LLP",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-wolf-fuhrman"     },
+  "donors": [{"name":"Richard\u0020Harrow","amount":125,"at":"2026-12-31T18:31:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-harrow"},{"name":"Albert\u0020Kahen","amount":150,"at":"2026-12-31T18:30:00.000Z","anonymous":false,"message":"","session":"manual-2026-12-31-kahen"},     {       "name":"Imtiaz Ghumman",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-ghumman"     },     {       "name":"Yelena Makarov MD PC",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-makarov"     },     {       "name":"Wolf & Fuhrman, LLP",       "amount":500,       "at":"2026-12-31T16:57:00.000Z",       "anonymous":false,       "message":"",       "session":"manual-2026-12-31-wolf-fuhrman"     },
     {
       "name":"Eugeny\u0020Rubashevsky\u0020and\u0020Tatyana\u0020Tchaikovskaya",
       "amount":180,
@@ -425,5 +425,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 13137
+  "raised": 13262
 }
