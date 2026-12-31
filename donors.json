@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "peretz and Mashie",
+      "amount": 54,
+      "at": "2026-12-31T02:43:04.000Z",
+      "anonymous": false,
+      "message": "hatzlacha",
+      "session": "cs_live_a0IXcElOfTAYrSRPFYjDUBMNg030CSLxafzIYvs5rcbAQwTj8gZsXwXUtf"
+    },
+    {
       "name": "The Birbrairs",
       "amount": 100,
       "at": "2026-12-31T00:37:53.000Z",
@@ -401,5 +409,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 11053
+  "raised": 11107
 }
