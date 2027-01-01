@@ -1,6 +1,14 @@
 {
   "donors": [
     {
+      "name": "Annette Regner",
+      "amount": 36,
+      "at": "2027-01-01T01:10:29.000Z",
+      "anonymous": false,
+      "message": "",
+      "session": "cs_live_a0bSEnUBMEtUnCOcRmK4mWglXNu6yZpPA2WAPdYXBeaeeQ8kSrJeYiWHKs"
+    },
+    {
       "name": "Jaclyn Weinholtz",
       "amount": 72,
       "at": "2026-12-31T23:01:49.000Z",
@@ -489,5 +497,5 @@
       "session": "cs_live_a0bcnejXOXp5Rvb5Ty1ZmWl0I40XsFDf3Cu5mAfisJcLZ63dfbEEJzBRYp"
     }
   ],
-  "raised": 13564
+  "raised": 13600
 }
